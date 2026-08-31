@@ -1988,3 +1988,12 @@ p + .classref-constant {
     border: 0px solid #7fbbe3;
     background: var(--role-button-background-color);
 }
+/* Custom rule to remove all images, videos, and logo layouts */
+img, 
+iframe, 
+video, 
+.video-container, 
+.responsive-video, 
+.sphinxcontrib-video {
+    display: none !important;
+}
